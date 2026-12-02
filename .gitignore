@@ -1,0 +1,20 @@
+# Qt / MinGW 构建产物
+release/
+debug/
+build/
+*.o
+*.obj
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+.qmake.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+
+# 运行时数据库（首次运行自动生成）
+hospital.db
+*.db-journal
+
+# 临时文件
+req.txt
