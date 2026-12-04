@@ -21,3 +21,5 @@ req.txt
 tools/
 *.docx
 screenshots/
+
+.qtcreator/
